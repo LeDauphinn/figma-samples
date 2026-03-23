@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Animate with Figma</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="poster" data-state="rest">
+      <section class="copy">
+        <h1 class="headline reveal" style="--delay: 0.08s">
+          Smart animate
+          <span>with Figma</span>
+        </h1>
+        <p class="meta reveal" style="--delay: 0.28s">
+          Figma for Edu
+          <span>Monthly workshop</span>
+        </p>
+      </section>
+
+      <section
+        class="scene reveal"
+        style="--delay: 0.18s"
+        aria-label="Abstract animated composition inspired by the Figma design"
+      >
+        <div class="scene-glow"></div>
+        <div class="ribbon" aria-hidden="true"></div>
+
+        <article class="stack-card" aria-hidden="true">
+          <span class="stack-line line-one"></span>
+          <span class="stack-line line-two"></span>
+          <span class="stack-line line-three"></span>
+        </article>
+
+        <article class="pattern-card" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </article>
+
+        <article class="focus-card" aria-hidden="true">
+          <div class="focus-diamond"></div>
+          <div class="focus-dot"></div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
