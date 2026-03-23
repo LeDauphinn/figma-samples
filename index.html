@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <title>Loading Delay Grid</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="demo">
+      <header class="hero">
+        <p class="eyebrow">Figma Interaction</p>
+        <h1>Loading delay</h1>
+        <p class="summary">
+          Tap a tab to swap the gallery through a loading state before the next
+          dataset appears.
+        </p>
+      </header>
+
+      <section class="gallery-demo" aria-labelledby="gallery-title">
+        <div class="gallery-demo__bar">
+          <div>
+            <h2 id="gallery-title">Animated grid</h2>
+            <p class="status" id="status" aria-live="polite"></p>
+          </div>
+          <button class="ghost-button" id="replay-button" type="button">
+            Replay transition
+          </button>
+        </div>
+
+        <div class="tablist" id="tablist" role="tablist" aria-label="Sections">
+        </div>
+
+        <div class="gallery-frame" id="gallery-frame">
+          <div class="gallery" id="gallery"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
